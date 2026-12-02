@@ -22,7 +22,12 @@ Classification-Tree
 
 Histogram Gradient Boosting Model
 
-    python .models/GradientBoostingClassifier/HGBC.py
+```bash
+git clone <repo-url> && cd Email-Spam-Detector
+python3 -m venv .venv && source .venv/bin/activate
+pip install -r requirements.txt
+python models/GradientBoostingClassifier/HGBC.py
+```
 
 Within these files are commented out lines that generated graphs for the different models on their initial versions. Those can be found under the reports/figures folder.
 
